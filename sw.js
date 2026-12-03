@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lager-meldung-823-v8';
+const CACHE_NAME = 'lager-meldung-823-v9';
 const PRECACHE = [
   './',
   './index.html',
